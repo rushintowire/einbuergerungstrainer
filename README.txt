@@ -1,0 +1,1 @@
+Dateien entpacken und in ein GitHub-Repository hochladen. Settings > Pages > Deploy from a branch > main / (root). Vor öffentlicher Veröffentlichung Bildrechte prüfen. Safari: Teilen > Zum Home-Bildschirm. Offline nach erfolgreichem Erstaufruf testen. Keine amtliche App. Lernfortschritt lokal, kann durch iOS gelöscht werden.
